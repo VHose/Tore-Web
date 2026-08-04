@@ -22,6 +22,15 @@
   }
 }
 
+/* Hide Next.js Dev Overlay Indicator Logo "N" */
+nextjs-portal,
+[data-next-badge],
+[data-nextjs-toast],
+[data-nextjs-dialog-overlay],
+button[aria-label="Next.js Dev Tools"] {
+  display: none !important;
+}
+
 /* Keyframe Animations */
 @keyframes pulseGlow {
   0%, 100% {

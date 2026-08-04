@@ -45,12 +45,14 @@ export default function Footer() {
               Navigasi Halaman
             </h4>
             <ul className="space-y-2.5 text-sm">
-              <li><a href="#hero" className="hover:text-orange-400 transition-colors">Dashboard Utama</a></li>
-              <li><a href="#leaderboard" className="hover:text-orange-400 transition-colors">Papan Peringkat (Season 4)</a></li>
-              <li><a href="#updates" className="hover:text-orange-400 transition-colors">Catatan Rilis (Updates)</a></li>
-              <li><a href="#membership" className="hover:text-orange-400 transition-colors">Sistem Membership</a></li>
-              <li><a href="#stories" className="hover:text-orange-400 transition-colors">Stories & Artikel</a></li>
-              <li><a href="#faq" className="hover:text-orange-400 transition-colors">Pertanyaan Umum (FAQ)</a></li>
+              <li><a href="/" className="hover:text-orange-400 transition-colors">Dashboard Utama</a></li>
+              <li><a href="/pre-register" className="text-orange-400 font-semibold hover:underline transition-colors">Pre-Register Season 5 (TOFU)</a></li>
+              <li><a href="/komunitas" className="text-emerald-400 font-semibold hover:underline transition-colors">Komunitas & Group WA (MOFU)</a></li>
+              <li><a href="/#leaderboard" className="hover:text-orange-400 transition-colors">Papan Peringkat (Season 4)</a></li>
+              <li><a href="/#updates" className="hover:text-orange-400 transition-colors">Catatan Rilis (Updates)</a></li>
+              <li><a href="/#membership" className="hover:text-orange-400 transition-colors">Sistem Membership</a></li>
+              <li><a href="/#stories" className="hover:text-orange-400 transition-colors">Stories & Artikel</a></li>
+              <li><a href="/#faq" className="hover:text-orange-400 transition-colors">Pertanyaan Umum (FAQ)</a></li>
             </ul>
           </div>
 

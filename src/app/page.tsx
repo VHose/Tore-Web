@@ -1,6 +1,8 @@
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
 import EmotionalBanner from "@/components/EmotionalBanner";
+import PreRegisterSection from "@/components/PreRegisterSection";
+import CommunitySection from "@/components/CommunitySection";
 import LeaderboardSection from "@/components/LeaderboardSection";
 import UpdatesSection from "@/components/UpdatesSection";
 import MembershipSection from "@/components/MembershipSection";
@@ -21,6 +23,12 @@ export default function Home() {
 
       {/* Emotional Storytelling & Copywriting Promo Banner */}
       <EmotionalBanner />
+
+      {/* Lead Funnel TOFU: Pre-Registration VIP Access */}
+      <PreRegisterSection />
+
+      {/* Lead Funnel MOFU: Komunitas & WhatsApp Group */}
+      <CommunitySection />
 
       {/* Leaderboard Section / Papan Peringkat */}
       <LeaderboardSection />
