@@ -1,0 +1,42 @@
+<svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="toreAppleLimeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stopColor="#9DE60D" />
+      <stop offset="100%" stopColor="#84CE00" />
+    </linearGradient>
+  </defs>
+
+  {/* Green Shield Squircle Badge */}
+  <path
+    d="M 22 5 C 36 4 64 4 78 5 C 92 6 96 16 96 28 L 96 62 C 96 79 76 93 50 97 C 24 93 4 79 4 62 L 4 28 C 4 16 8 6 22 5 Z"
+    fill="url(#toreAppleLimeGrad)"
+  />
+
+  {/* Dark Navy Stylized Athletic 'T' Icon */}
+  <g fill="#0B2136">
+    <path
+      d="M 20 20 
+         L 80 20 
+         C 85 20, 89 24.5, 89 30.5 
+         C 89 36.5, 85 41, 80 41 
+         L 57 41 
+         L 49 74 
+         C 47 80, 37 80, 35 74 
+         L 27 41 
+         L 20 41 
+         C 15 41, 11 36.5, 11 30.5 
+         C 11 24.5, 15 20, 20 20 Z"
+    />
+  </g>
+
+  {/* Inner Lime Slot line accent inside T stem */}
+  <line
+    x1="41"
+    y1="32"
+    x2="37"
+    y2="66"
+    stroke="url(#toreAppleLimeGrad)"
+    strokeWidth="4.5"
+    strokeLinecap="round"
+  />
+</svg>

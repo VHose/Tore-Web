@@ -1,6 +1,7 @@
 "use client";
 
 import { Download, QrCode, Sparkles, MapPin, Trophy, ShieldCheck, Flame, ArrowRight, Smartphone, Play } from "lucide-react";
+import ToreLogo from "./ToreLogo";
 
 export default function StrongCTASection() {
   return (
@@ -113,8 +114,8 @@ export default function StrongCTASection() {
                       <rect x="52" y="80" width="10" height="10" fill="#0f172a" />
                     </svg>
                     <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-                      <div className="px-2 py-1 rounded-lg bg-slate-900 border border-slate-700 text-white font-black font-heading flex items-center justify-center text-xs shadow">
-                        <span className="text-[#FF5500]">TO</span><span className="text-[#84CC16]">RE</span>
+                      <div className="p-1 rounded-xl bg-slate-900 border border-slate-700 shadow-md">
+                        <ToreLogo iconOnly size="sm" />
                       </div>
                     </div>
                   </div>

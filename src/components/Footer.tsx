@@ -17,7 +17,7 @@ export default function Footer() {
           {/* Col 1 & 2: Brand Info */}
           <div className="lg:col-span-2 space-y-4">
             <a href="#hero" className="inline-block">
-              <ToreLogo />
+              <ToreLogo variant="dark" />
             </a>
 
             <p className="text-sm text-slate-400 max-w-sm leading-relaxed">
